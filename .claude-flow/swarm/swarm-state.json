@@ -1,0 +1,23 @@
+{
+  "swarms": {
+    "swarm-1776126536507-86gd1y": {
+      "swarmId": "swarm-1776126536507-86gd1y",
+      "topology": "hierarchical-mesh",
+      "maxAgents": 15,
+      "status": "running",
+      "agents": [],
+      "tasks": [],
+      "config": {
+        "topology": "hierarchical-mesh",
+        "maxAgents": 15,
+        "strategy": "specialized",
+        "communicationProtocol": "message-bus",
+        "autoScaling": true,
+        "consensusMechanism": "majority"
+      },
+      "createdAt": "2026-04-14T00:28:56.507Z",
+      "updatedAt": "2026-04-14T00:28:56.507Z"
+    }
+  },
+  "version": "3.0.0"
+}
